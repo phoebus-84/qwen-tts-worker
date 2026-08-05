@@ -39,7 +39,7 @@ jobs:
           (cd dist && shasum -a 256 qwen_tts_worker-* > SHA256SUMS)
           shasum -a 256 requirements.txt >> dist/SHA256SUMS
           cp requirements.txt dist/
-      - uses: actions/attest-build-provenance@v2
+      - uses: actions/attest-build-provenance@v4
         with:
           subject-path: "dist/*"
       - name: Create immutable GitHub release
