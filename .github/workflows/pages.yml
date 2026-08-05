@@ -44,7 +44,7 @@ jobs:
           PYTHONPATH=src python evaluation/package_listening_review.py verify \
             --archive /tmp/review/candidate-qtw-v1-listening-review.tar.gz \
             --destination site/listening/candidate-qtw-v1
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
